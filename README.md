@@ -1,3 +1,7 @@
+> [!CAUTION]
+> # 🛑 DO NOT CONTACT ME IN GAME ABOUT THIRD-PARTY CONTENT OR ADD-ONS 🛑
+> **This means no tells, no party chat, no linkshell chat. Do not bring it up in game at all.**
+
 # Omen
 
 Omen tracker for Windower 4 (FFXI): floor objective, omen count, bonus-objective timer and live progress bars, with an EnemyBar2-style look.
